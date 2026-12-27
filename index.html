@@ -269,22 +269,23 @@
 
       <!-- SCHEDULE -->
       <div class="sched-card">
-        <div class="sched-head">📅 Ближайший урок</div>
+        <div class="sched-head">📅 Ближайшие уроки</div>
         <div class="sched-item">
           <div class="sched-dot"></div>
           <div class="sched-day">Среда</div>
           <div class="sched-time">30 декабря, 14:00 МСК</div>
         </div>
-        <div class="sched-head" style="margin-top:14px">📅 Расписание</div>
-        <div class="sched-item">
-          <div class="sched-dot"></div>
-          <div class="sched-day">Среда</div>
-          <div class="sched-time">20:00</div>
-        </div>
         <div class="sched-item">
           <div class="sched-dot"></div>
           <div class="sched-day">Суббота</div>
           <div class="sched-time">14:00</div>
+        </div>
+        <!-- обычная среда: классы «sched-day reg» / «sched-time reg» бот НЕ читает; после 30 декабря убрать « reg» и дату выше -->
+        <div class="sched-sub">Обычное расписание</div>
+        <div class="sched-item">
+          <div class="sched-dot reg"></div>
+          <div class="sched-day reg">Среда</div>
+          <div class="sched-time reg">20:00</div>
         </div>
       </div>
 
